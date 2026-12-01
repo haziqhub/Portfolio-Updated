@@ -190,15 +190,15 @@ export const projectsData = [
     ],
     primaryImage: '/images/cake-house/1.jpg',
     secondaryImages: [
-      '/images/cake-house/2.png',
-      '/images/cake-house/3.png'
+      '/images/cake-house/2.PNG',
+      '/images/cake-house/3.PNG'
     ],
     galleryImages: [
-      { src: '/images/cake-house/1.png', title: 'Bakery Homepage & Hero Section' },
-      { src: '/images/cake-house/2.png', title: 'Cake Collection & Product Showcase' },
-      { src: '/images/cake-house/3.png', title: 'Cake Details & Customization' },
-      { src: '/images/cake-house/4.png', title: 'Shopping Cart & Ordering Experience' },
-      { src: '/images/cake-house/5.png', title: 'Shopping Cart & Ordering Experience' }
+      { src: '/images/cake-house/1.jpg', title: 'Bakery Homepage & Hero Section' },
+      { src: '/images/cake-house/2.PNG', title: 'Cake Collection & Product Showcase' },
+      { src: '/images/cake-house/3.PNG', title: 'Cake Details & Customization' },
+      { src: '/images/cake-house/4.PNG', title: 'Shopping Cart & Ordering Experience' },
+      { src: '/images/cake-house/5.PNG', title: 'Shopping Cart & Ordering Experience' }
     ],
     videoUrl: null,
     liveUrl: 'https://cakes-and-dream-cakesanddream.vercel.app/',
