@@ -12,22 +12,22 @@ export const projectsData = [
       'REST API',
       'JavaScript'
     ],
-    primaryImage: '/dist/images/Stayora/1.PNG',
+    primaryImage: '/images/Stayora/1.PNG',
     secondaryImages: [
-      '/dist/images/Stayora/5.PNG',
-      '/dist/images/Stayora/8.PNG'
+      '/images/Stayora/5.PNG',
+      '/images/Stayora/8.PNG'
     ],
     galleryImages: [
-      { src: '/dist/images/Stayora/1.PNG', title: 'Admin Dashboard Overview' },
-      { src: '/dist/images/Stayora/2.PNG', title: 'Guest Dashboard' },
-      { src: '/dist/images/Stayora/5.PNG', title: 'Hotel Room Management' },
-      { src: '/dist/images/Stayora/3.PNG', title: 'Booking Management System' },
-      { src: '/dist/images/Stayora/6.PNG', title: 'Users & Staff Management' },
-      { src: '/dist/images/Stayora/4.PNG', title: 'Invoices & Payment Management' },
-      { src: '/dist/images/Stayora/7.PNG', title: 'Housekeeping & Service Requests' },
-      { src: '/dist/images/Stayora/8.PNG', title: 'Housekeeping & Service Requests' },
-      { src: '/dist/images/Stayora/9.PNG', title: 'Housekeeping & Service Requests' },
-      { src: '/dist/images/Stayora/10.PNG', title: 'Housekeeping & Service Requests' }
+      { src: '/images/Stayora/1.PNG', title: 'Admin Dashboard Overview' },
+      { src: '/images/Stayora/2.PNG', title: 'Guest Dashboard' },
+      { src: '/images/Stayora/5.PNG', title: 'Hotel Room Management' },
+      { src: '/images/Stayora/3.PNG', title: 'Booking Management System' },
+      { src: '/images/Stayora/6.PNG', title: 'Users & Staff Management' },
+      { src: '/images/Stayora/4.PNG', title: 'Invoices & Payment Management' },
+      { src: '/images/Stayora/7.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/images/Stayora/8.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/images/Stayora/9.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/images/Stayora/10.PNG', title: 'Housekeeping & Service Requests' }
     ],
     githubUrl: 'https://github.com/haziqhub/luxurystay-hms.git',
     featured: true
@@ -188,7 +188,7 @@ export const projectsData = [
       'HTML5',
       'UI/UX Design'
     ],
-    primaryImage: 'dist/images/cake-house/1.jpg',
+    primaryImage: '/images/cake-house/1.jpg',
     secondaryImages: [
       '/images/cake-house/2.png',
       '/images/cake-house/3.png'
