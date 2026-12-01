@@ -1,5 +1,38 @@
 export const projectsData = [
-  // ================= 1. LAPTOP HARBOR =================
+  {
+    id: 'stayora',
+    order: 1,
+    title: 'HOTEL MANAGEMENT SYSTEM',
+    category: 'Full-Stack Web Application',
+    description: 'A full-stack hotel management system with dedicated admin and guest dashboards, room management, bookings, users and staff management, invoices, payments, housekeeping, and service requests.',
+    technologies: [
+      'React.js',
+      'Node.js',
+      'Express.js',
+      'REST API',
+      'JavaScript'
+    ],
+    primaryImage: '/dist/images/Stayora/1.PNG',
+    secondaryImages: [
+      '/dist/images/Stayora/5.PNG',
+      '/dist/images/Stayora/8.PNG'
+    ],
+    galleryImages: [
+      { src: '/dist/images/Stayora/1.PNG', title: 'Admin Dashboard Overview' },
+      { src: '/dist/images/Stayora/2.PNG', title: 'Guest Dashboard' },
+      { src: '/dist/images/Stayora/5.PNG', title: 'Hotel Room Management' },
+      { src: '/dist/images/Stayora/3.PNG', title: 'Booking Management System' },
+      { src: '/dist/images/Stayora/6.PNG', title: 'Users & Staff Management' },
+      { src: '/dist/images/Stayora/4.PNG', title: 'Invoices & Payment Management' },
+      { src: '/dist/images/Stayora/7.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/dist/images/Stayora/8.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/dist/images/Stayora/9.PNG', title: 'Housekeeping & Service Requests' },
+      { src: '/dist/images/Stayora/10.PNG', title: 'Housekeeping & Service Requests' }
+    ],
+    githubUrl: 'https://github.com/haziqhub/luxurystay-hms.git',
+    featured: true
+  },
+  // ================= 2. LAPTOP HARBOR =================
   {
     id: 'laptop-harbor',
     order: 1,
@@ -25,54 +58,39 @@ export const projectsData = [
     ],
     videoUrl: null,
     liveUrl: null,
-    githubUrl: 'https://github.com/netox44/Flutter-Project',
+    githubUrl: 'https://github.com/haziqhub/Laptop-Harbor.git',
     featured: true
   },
 
-  // ================= 2. INSURANCE SYSTEM =================
+  // ================= 3. INSURANCE SYSTEM =================
   {
     id: 'insurance-system',
-    order: 2,
+    order: 3,
     title: 'INSURANCE SYSTEM',
     category: 'Enterprise Web Platform',
-    tagline: 'Enterprise policy management portal powered by ASP.NET Core MVC and relational SQL Server architectures.',
-    description: 'A dynamic insurance management web application that enables users to explore plans, submit policy requests, and manage records with secure backend authentication and SQL database integration.',
-    technologies: ['ASP.NET Core MVC', 'C#', 'SQL Server', 'Entity Framework Core', 'Bootstrap'],
+    description: 'An insurance management web application for exploring plans, submitting policy requests, and managing records.',
+    technologies: [
+      'ASP.NET Core MVC',
+      'C#',
+      'SQL Server',
+      'Entity Framework Core',
+      'Bootstrap'
+    ],
     primaryImage: '/images/Insurance/1.png',
     secondaryImages: [
       '/images/Insurance/2.png',
       '/images/Insurance/3.png'
     ],
     galleryImages: [
-      { src: '/images/Insurance/1.png', title: 'Enterprise Portal Overview' },
-      { src: '/images/Insurance/2.png', title: 'Policy Exploration & Quotation' },
-      { src: '/images/Insurance/3.png', title: 'Underwriting Verification Portal' },
-      { src: '/images/Insurance/4.png', title: 'Policy Records & Audit Trail' },
-      { src: '/images/Insurance/5.png', title: 'Claims Management Dashboard' },
-      { src: '/images/Insurance/6.png', title: 'User Security & Role Access' },
-      { src: '/images/Insurance/7.png', title: 'System Analytics & Reports' }
+      { src: '/images/Insurance/1.png', title: 'Insurance Dashboard' },
+      { src: '/images/Insurance/2.png', title: 'Policy Management' },
+      { src: '/images/Insurance/3.png', title: 'Claims Management' },
+      { src: '/images/Insurance/4.png', title: 'Claims Management' },
+      { src: '/images/Insurance/5.png', title: 'Claims Management' },
+      { src: '/images/Insurance/6.png', title: 'Claims Management' },
+      { src: '/images/Insurance/7.png', title: 'Claims Management' },
     ],
-    videoUrl: null,
-    liveUrl: null,
-    githubUrl: 'https://github.com/netox44/Insurence',
-    featured: true
-  },
-
-  // ================= 3. CONCEPT DESIGN — BMW =================
-  {
-    id: 'bmw-concept',
-    order: 3,
-    title: 'CONCEPT DESIGN — BMW',
-    category: 'High-Performance Web Experience',
-    tagline: 'Conceptual digital showroom interface engineered with dynamic parallax depth and fluid layout choreography.',
-    description: 'A conceptual high-performance interface for BMW. Designed with rich parallax scrolling animations, dynamic configuration options, and responsive elements to simulate a premium showroom experience.',
-    technologies: ['HTML5', 'Tailwind CSS / Grid', 'JavaScript ES6', 'GSAP Web Animations'],
-    primaryImage: null,
-    secondaryImages: [],
-    galleryImages: [],
-    videoUrl: '/videos/BM.mp4',
-    liveUrl: 'https://maazbmwproj.netlify.app/',
-    githubUrl: 'https://github.com/netox44',
+    githubUrl: 'https://github.com/haziqhub/Insurance-Web.git',
     featured: true
   },
 
@@ -98,8 +116,8 @@ export const projectsData = [
       { src: '/images/Glow nd Grace/8.png', title: 'Mobile Responsive View' }
     ],
     videoUrl: null,
-    liveUrl: 'https://gracendglowbymz.netlify.app/',
-    githubUrl: 'https://github.com/netox44/Grace-nd-Glow',
+    liveUrl: 'https://glow-and-grace-glow-and-grace.vercel.app/',
+    githubUrl: 'https://github.com/haziqhub/glow-and-grace.git',
     featured: false
   },
 
@@ -125,8 +143,8 @@ export const projectsData = [
       { src: '/images/Zenflow/8.png', title: 'Mobile Experience Preview' }
     ],
     videoUrl: null,
-    liveUrl: 'https://zenflowbymz.netlify.app/',
-    githubUrl: 'https://github.com/netox44/Zenflow',
+    liveUrl: 'https://zenflow-studio-zenflow-studio.vercel.app/',
+    githubUrl: 'https://github.com/haziqhub/zenflow-studio.git',
     featured: false
   },
 
@@ -148,31 +166,44 @@ export const projectsData = [
       { src: '/images/GS/4.png', title: 'Cart Summary & Checkout UI' }
     ],
     videoUrl: null,
-    liveUrl: 'https://mzgiftshop.netlify.app',
-    githubUrl: 'https://github.com/netox44/Giftshop-redesign',
+    liveUrl: 'https://giftshop-studio.vercel.app/',
+    githubUrl: 'https://github.com/haziqhub/GiftShop-Studio.git',
     featured: false
   },
 
-  // ================= 7. ABIBAS =================
+
+  // ================= 8. CAKE HOUSE =================
   {
-    id: 'abibas',
-    order: 7,
-    title: 'ABIBAS',
-    category: 'MODERN UI/UX PLATFORM',
-    tagline: 'Precision athletic streetwear digital showroom focused on motion dynamics and device usability.',
-    description: 'A modern UI design platform focused on smooth layouts, animations, and high usability across devices.',
-    technologies: ['JavaScript', 'Tailwind CSS', 'CSS3', 'HTML5', 'UI/UX Architecture'],
-    primaryImage: '/images/abibas/Screenshot 2026-07-23 215408.png',
-    secondaryImages: [],
+    id: 'cake-house',
+    order: 8,
+    title: 'CAKE HOUSE',
+    category: 'MODERN BAKERY E-COMMERCE PLATFORM',
+    tagline: 'A delightful online cake shopping experience focused on elegant design, product presentation, and seamless ordering.',
+    description: 'A modern cake and bakery website designed to showcase delicious creations and make online ordering simple. It features an attractive product display, cake collections, detailed product pages, and a smooth shopping experience across all devices.',
+    technologies: [
+      'JavaScript',
+      'React.js',
+      'Tailwind CSS',
+      'CSS3',
+      'HTML5',
+      'UI/UX Design'
+    ],
+    primaryImage: 'dist/images/cake-house/1.jpg',
+    secondaryImages: [
+      '/images/cake-house/2.png',
+      '/images/cake-house/3.png'
+    ],
     galleryImages: [
-      { src: '/images/abibas/Screenshot 2026-07-23 215408.png', title: 'Footwear Experience Landing' },
-      { src: '/images/abibas/Screenshot 2026-07-23 215514.png', title: 'Product Interaction & Angles' },
-      { src: '/images/abibas/Screenshot 2026-07-23 215545.png', title: 'Collection Overview Layout' },
-      { src: '/images/abibas/Screenshot 2026-07-23 215643.png', title: 'Purchase Checkout Flow' }
+      { src: '/images/cake-house/1.png', title: 'Bakery Homepage & Hero Section' },
+      { src: '/images/cake-house/2.png', title: 'Cake Collection & Product Showcase' },
+      { src: '/images/cake-house/3.png', title: 'Cake Details & Customization' },
+      { src: '/images/cake-house/4.png', title: 'Shopping Cart & Ordering Experience' },
+      { src: '/images/cake-house/5.png', title: 'Shopping Cart & Ordering Experience' }
     ],
     videoUrl: null,
-    liveUrl: 'https://abibasbymaaz.netlify.app/',
-    githubUrl: 'https://github.com/netox44',
+    liveUrl: null,
+    githubUrl: 'https://github.com/haziqhub/Cakes-and-Dream.git',
     featured: false
   }
+
 ];

@@ -9,7 +9,8 @@ const skillPillars = [
       'C# PROGRAMMING',
       'ASP.NET CORE & WEB APIS',
       'ENTITY FRAMEWORK CORE',
-      'MVC ARCHITECTURE'
+      'MVC ARCHITECTURE',
+      'RESTFULL APIS'
     ]
   },
   {
