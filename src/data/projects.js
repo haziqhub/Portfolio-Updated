@@ -201,7 +201,7 @@ export const projectsData = [
       { src: '/images/cake-house/5.png', title: 'Shopping Cart & Ordering Experience' }
     ],
     videoUrl: null,
-    liveUrl: null,
+    liveUrl: 'https://cakes-and-dream-cakesanddream.vercel.app/',
     githubUrl: 'https://github.com/haziqhub/Cakes-and-Dream.git',
     featured: false
   }
